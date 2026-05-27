@@ -1,0 +1,118 @@
+﻿pre[lang=tabplayer] {
+    font-size: 13px;
+    font-family: monospace;
+    clear: both;
+    padding: 0 2% 0 2%;
+}
+
+pre[lang=tabplayer].minimize {
+    display: none;
+}
+
+pre[lang=tabplayer].window {
+    height: 10pc; 
+    overflow-y: scroll;
+}
+
+pre[lang=tabplayer] span.note {
+    color: blue;
+    background-color: transparent;
+}
+
+pre span.played {
+    font-weight: bold;
+    z-index: -1;
+    background-image: url('../img/note-bkg.png');
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+div.tabPlayerControls {
+    margin-bottom: 2px;
+    width: 100%;
+    /*font-size: 11px;*/
+    background-color: #e0e0e0;
+    border-radius: 10px;
+    font-family: monospace;
+}
+
+div.tabPlayerControls span {
+    margin: 0 6px 0 6px;
+}
+
+div.tabPlayerControls select {
+    font-family: monospace;
+    margin-top: 3px;
+}
+
+div.tabPlayerControls select #ddlTempo {
+    /*font-size: 11px;*/
+    width: 100%;
+}
+
+div.barTime, div.tuning {
+    display: inline;
+}
+
+a.playerButton {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    padding: 4px;
+    vertical-align: top;
+    /* Makes the buttons not highlight on double click */
+    -webkit-touch-callout: none; /* iOS Safari */
+    -webkit-user-select: none; /* Safari */
+    -moz-user-select: none; /* Old versions of Firefox */
+    -ms-user-select: none; /* Internet Explorer/Edge */
+    user-select: none; /* Chrome, Edge, Opera and Firefox */
+}
+
+a.playerButton.play {
+    content: url('../img/play-circle-fill.svg');
+}
+a.playerButton.pause {
+    content: url('../img/pause-circle-fill.svg');
+}
+a.playerButton.stop {
+    content: url('../img/stop-circle-fill.svg');
+}
+a.playerButton.settings {
+    content: url('../img/gear-fill.svg');
+}
+a.playerButton.guitar {
+    content: url('../img/guitar.svg');
+}
+a.playerButton.piano {
+    content: url('../img/piano.svg');
+}
+a.playerButton.download {
+    content: url('../img/download-file-round.svg');
+}
+a.playerButton.clear {
+    content: url('../img/trash-fill.svg');
+}
+
+a.playerButton.minimize,
+a.playerButton.window,
+a.playerButton.maximize { float: right; }
+
+a.playerButton.minimize {
+    content: url('../img/chevron-bar-contract.svg');
+}
+a.playerButton.window {
+    content: url('../img/chevron-bar-expand.svg');
+}
+a.playerButton.maximize {
+    content: url('../img/fullscreen.svg');
+    margin-right: 3px;
+}
+.editable {
+    padding: 10px;
+    background-color: #fafafa;
+    font-family: monospace;
+    border-style: solid;
+    border-width: 2px;
+    border-color: #e0e0e0;
+    border-radius: 10px;
+}
